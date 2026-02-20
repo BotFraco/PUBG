@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ Pro FPS Sens Calibrator</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                SENSIBILIDADE <span class="highlight">PRO</span>
+            </div>
+            <p class="subtitle">Calculadora de Sensibilidade Avançada p/ Armas</p>
+        </header>
+
+        <!-- TUTORIAL DE VIDEO -->
+        <section class="tutorial-section glass-panel" style="margin-bottom: 3rem; text-align: center;">
+            <div class="section-title" style="margin-bottom: 1rem;">
+                <h2 style="font-size: 1.5rem; color: var(--text-main);">APRENDA COMO USAR</h2>
+            </div>
+            <div class="video-container"
+                style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; border: 1px solid var(--panel-border);">
+                <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                    src="https://www.youtube.com/embed/ejLiC4cSApk?si=Wy91k3yAuu_eFUTr" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="warning-card glass-panel">
+            <div class="warning-header">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                    </path>
+                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <h2>CONFIGURAÇÕES CRÍTICAS ANTES DO CÁLCULO</h2>
+            </div>
+            <div class="warning-content">
+                <div class="step critical">
+                    <span class="step-num">1</span>
+                    <div style="width: 100%;">
+                        <h3>Desligue a "Aceleração de Deslize Horizontal"</h3>
+                        <p>Vá em <code>Configurações > Controles > Controles Avançados</code> e desative para não
+                            distorcer a sensibilidade do dedo.</p>
+                        <div
+                            style="margin-top: 1rem; border: 2px solid var(--danger); border-radius: 8px; overflow: hidden;">
+                            <img src="img/print3.png" alt="Aceleração de Deslize Horizontal"
+                                style="width: 100%; display: block;"
+                                onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'>Coloque a imagem print3.png na pasta img/</div>'">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step critical">
+                    <span class="step-num">2</span>
+                    <div style="width: 100%;">
+                        <h3>Desative "Configurações separadas" (Sensibilidade Giroscópica ao Mirar)</h3>
+                        <p>Vá em <code>Configurações > Sensibilidade</code> e desabilite para usar a matriz unificada da
+                            calculadora.</p>
+                        <div
+                            style="margin-top: 1rem; border: 2px solid var(--danger); border-radius: 8px; overflow: hidden;">
+                            <img src="img/print2.png" alt="Configurações Separadas Giroscópio"
+                                style="width: 100%; display: block;"
+                                onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'>Coloque a imagem print2.png na pasta img/</div>'">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step critical">
+                    <span class="step-num">3</span>
+                    <div style="width: 100%;">
+                        <h3>Desligue as "Funções da Mira"</h3>
+                        <p>Vá em <code>Configurações > Controles > Controles Avançados</code> e desative para evitar
+                            bugs de transição de mira.</p>
+                        <div
+                            style="margin-top: 1rem; border: 2px solid var(--danger); border-radius: 8px; overflow: hidden;">
+                            <img src="img/print1.png" alt="Funções da Mira" style="width: 100%; display: block;"
+                                onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'>Coloque a imagem print1.png na pasta img/</div>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELEÇÃO DE MODO DE JOGO -->
+        <section class="playstyle-toggle glass-panel" style="margin-bottom: 3rem; text-align: center;">
+            <div class="section-title" style="margin-bottom: 1rem;">
+                <h2 style="font-size: 1.5rem; color: var(--text-main);">COMO VOCÊ JOGA?</h2>
+            </div>
+            <div style="display: flex; justify-content: center; gap: 2rem;">
+                <label style="cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                    <input type="radio" name="playstyle" value="lente" checked style="transform: scale(1.5);">
+                    <span style="font-size: 1.1rem; font-weight: 600;">Somente Lente (Dedo)</span>
+                </label>
+                <label style="cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                    <input type="radio" name="playstyle" value="giro" style="transform: scale(1.5);">
+                    <span style="font-size: 1.1rem; font-weight: 600;">Uso Giroscópio</span>
+                </label>
+            </div>
+        </section>
+
+        <div class="calculator-cards">
+            <!-- CALCULADORA LENTE -->
+            <div class="calc-section lens-theme">
+                <section class="calibration-section">
+                    <div class="section-title">
+                        <h2>I. MÉTODO MESTRE: LENTE (TOUCH)</h2>
+                    </div>
+
+                    <form id="calibration-form-lens" class="glass-panel">
+                        <div class="input-group">
+                            <label for="arma-origem-lens">Arma de Origem (Sua Ref):</label>
+                            <select id="arma-origem-lens"></select>
+                        </div>
+
+
+
+                        <div class="input-group">
+                            <label for="base-scope-lens">Tipo de Mira (Sua Ref):</label>
+                            <select id="base-scope-lens">
+                                <option value="tpp">3ª Pessoa (TPP) - Sem Mira</option>
+                                <option value="fpp">1ª Pessoa (FPP) - Sem Mira</option>
+                                <option value="reddot" selected>Red Dot / Holo / Ferro</option>
+                                <option value="2x">Mira 2x</option>
+                                <option value="3x">Mira 3x</option>
+                                <option value="4x">Mira 4x</option>
+                                <option value="6x">Mira 6x</option>
+                                <option value="8x">Mira 8x</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="base-value-lens">Valor da Sensibilidade:</label>
+                            <input type="number" id="base-value-lens" step="0.1" required placeholder="Ex: 50">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="micro-lens">Microajuste Fino (+/- %):</label>
+                            <input type="number" id="micro-lens" step="0.1" value="0" placeholder="Ex: -5 ou 2.5">
+                        </div>
+
+                        <div class="input-group" style="width: 100%; margin-top: 1rem;">
+                            <button type="button" id="calc-btn-lens" class="glow-on-hover btn-lens"
+                                style="width: 100%;">CALCULAR LENTE</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section id="results-wrapper-lens" class="hidden">
+                    <div class="unified-view active">
+                        <div class="tables-container" id="tables-container-lens">
+                            <!-- Tables will be injected here -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- CALCULADORA GIROSCÓPIO -->
+            <div class="calc-section gyro-theme hidden" id="gyro-calculator-section">
+                <section class="calibration-section">
+                    <div class="section-title">
+                        <h2>II. MÉTODO MESTRE: GIROSCÓPIO</h2>
+                    </div>
+
+                    <form id="calibration-form-gyro" class="glass-panel">
+                        <div class="input-group">
+                            <label for="arma-origem-gyro">Arma de Origem (Sua Ref):</label>
+                            <select id="arma-origem-gyro"></select>
+                        </div>
+
+
+
+                        <div class="input-group">
+                            <label for="base-scope-gyro">Tipo de Mira (Sua Ref):</label>
+                            <select id="base-scope-gyro">
+                                <option value="tpp">3ª Pessoa (TPP) - Sem Mira</option>
+                                <option value="fpp">1ª Pessoa (FPP) - Sem Mira</option>
+                                <option value="reddot" selected>Red Dot / Holo / Ferro</option>
+                                <option value="2x">Mira 2x</option>
+                                <option value="3x">Mira 3x</option>
+                                <option value="4x">Mira 4x</option>
+                                <option value="6x">Mira 6x</option>
+                                <option value="8x">Mira 8x</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="base-value-gyro">Valor da Sensibilidade:</label>
+                            <input type="number" id="base-value-gyro" step="0.1" required placeholder="Ex: 300">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="micro-gyro">Microajuste Fino (+/- %):</label>
+                            <input type="number" id="micro-gyro" step="0.1" value="0" placeholder="Ex: -5 ou 2.5">
+                        </div>
+
+                        <div class="input-group" style="width: 100%; margin-top: 1rem;">
+                            <button type="button" id="calc-btn-gyro" class="glow-on-hover btn-gyro"
+                                style="width: 100%;">CALCULAR GIROSCÓPIO</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section id="results-wrapper-gyro" class="hidden">
+                    <div class="unified-view active">
+                        <div class="tables-container" id="tables-container-gyro">
+                            <!-- Tables will be injected here -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    <div id="toast" class="toast">Copiado para a área de transferência!</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
